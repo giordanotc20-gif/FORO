@@ -1,1 +1,1 @@
-# Nueva línea de código agregada en equipo
+# Nueva línea de código
